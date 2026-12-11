@@ -94,12 +94,6 @@ Everything profiled for Spotify is published on APIs.io rather than in this repo
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/spotify/](https://apis.io/graphqls/spotify/spotify-graphql/)
-
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
@@ -169,6 +163,26 @@ Postman and Open Collection request collections.
 - [Spotify Web Albums Player API](https://apis.io/collections/spotify/postman-spotify-player-api/)
 - …and 5 more published on APIs.io
 
+#### Overlays (15)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Spotify Albums Api Phrasing Overlay](https://apis.io/overlays/spotify/spotify-albums-api-phrasing-overlay/)
+- [Spotify Artists Api Phrasing Overlay](https://apis.io/overlays/spotify/spotify-artists-api-phrasing-overlay/)
+- [Spotify Audiobooks Api Phrasing Overlay](https://apis.io/overlays/spotify/spotify-audiobooks-api-phrasing-overlay/)
+- [Spotify Categories Api Phrasing Overlay](https://apis.io/overlays/spotify/spotify-categories-api-phrasing-overlay/)
+- [Spotify Chapters Api Phrasing Overlay](https://apis.io/overlays/spotify/spotify-chapters-api-phrasing-overlay/)
+- [Spotify Episodes Api Phrasing Overlay](https://apis.io/overlays/spotify/spotify-episodes-api-phrasing-overlay/)
+- [Spotify Genres Api Phrasing Overlay](https://apis.io/overlays/spotify/spotify-genres-api-phrasing-overlay/)
+- [Spotify Library Api Phrasing Overlay](https://apis.io/overlays/spotify/spotify-library-api-phrasing-overlay/)
+- [Spotify Markets Api Phrasing Overlay](https://apis.io/overlays/spotify/spotify-markets-api-phrasing-overlay/)
+- [Spotify Player Api Phrasing Overlay](https://apis.io/overlays/spotify/spotify-player-api-phrasing-overlay/)
+- [Spotify Playlists Api Phrasing Overlay](https://apis.io/overlays/spotify/spotify-playlists-api-phrasing-overlay/)
+- [Spotify Search Api Phrasing Overlay](https://apis.io/overlays/spotify/spotify-search-api-phrasing-overlay/)
+- [Spotify Shows Api Phrasing Overlay](https://apis.io/overlays/spotify/spotify-shows-api-phrasing-overlay/)
+- [Spotify Tracks Api Phrasing Overlay](https://apis.io/overlays/spotify/spotify-tracks-api-phrasing-overlay/)
+- [Spotify Users Api Phrasing Overlay](https://apis.io/overlays/spotify/spotify-users-api-phrasing-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -213,26 +227,29 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.spotify.com/)
+- [Documentation](https://developer.spotify.com/)
 - [Getting started](https://developer.spotify.com/documentation/web-api/tutorials/getting-started)
 - [Changelog](https://developer.spotify.com/documentation/web-api/references/changes/february-2026)
 - [Blog](https://newsroom.spotify.com/feed/)
+- [Security](https://www.spotify.com/bounty)
 - [Terms of service](https://developer.spotify.com/terms)
+- [Privacy policy](https://portal.spotify.com/privacy-policy)
 - [GitHub](https://github.com/spotify)
 
 ## API Evangelist rating
 
-**Kin Score 48.4** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 52.8** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 63.5 |
+| Contract quality | 77.9 |
 | Contract governance | 27.3 |
-| Operational transparency | 36.8 |
+| Operational transparency | 35.7 |
 | Developer ergonomics | 41.7 |
-| Access clarity | 31.6 |
+| Access clarity | 36.2 |
 
-**Agent readiness 33.3** — agent-ready
+**Agent readiness 35.0** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -243,7 +260,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | negotiable (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -257,6 +274,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 36.3** — Horizontal (data, software, accessibility, platform)
 
